@@ -1,0 +1,134 @@
+[
+  {
+    "id": "mail-1",
+    "email": {
+      "from": "einkauf@weber.example",
+      "date": "2027-01-11",
+      "subject": "Order",
+      "text": "Hi, same as last time, but twenty more.\n\nWeber"
+    },
+    "status": "Waiting for a person",
+    "order": {
+      "customerId": "2077",
+      "productId": "7310",
+      "quantity": 100,
+      "deliveryDate": "2027-01-11"
+    },
+    "checks": [
+      {
+        "name": "All fields",
+        "ok": true,
+        "why": "4 of 4"
+      },
+      {
+        "name": "One match",
+        "ok": true,
+        "why": "Weber, M8 bolt, blue"
+      },
+      {
+        "name": "Normal amount",
+        "ok": true,
+        "why": "usually 60 to 120"
+      },
+      {
+        "name": "In stock",
+        "ok": true,
+        "why": "500 in stock"
+      }
+    ],
+    "steps": [
+      {
+        "title": "Receive it",
+        "by": "Code",
+        "wentIn": {
+          "from": "einkauf@weber.example",
+          "subject": "Order",
+          "date": "2027-01-11"
+        },
+        "cameOut": "Hi, same as last time, but twenty more.\n\nWeber",
+        "seconds": 0.0
+      },
+      {
+        "title": "Is it an order?",
+        "by": "AI",
+        "wentIn": "Hi, same as last time, but twenty more.\n\nWeber",
+        "cameOut": {
+          "isOrder": true,
+          "reason": "The subject line is 'Order', and the body states 'same as last time, but twenty more,' indicating a request to purchase additional items (i.e., an order)."
+        },
+        "seconds": 2.953
+      },
+      {
+        "title": "Read it",
+        "by": "AI",
+        "wentIn": "Hi, same as last time, but twenty more.\n\nWeber",
+        "cameOut": {
+          "customer": null,
+          "product": null,
+          "quantity": 20,
+          "deliveryDate": "2027-01-11",
+          "sameAsLastTime": true,
+          "quantityIsExtra": true
+        },
+        "seconds": 14.284
+      },
+      {
+        "title": "Find the IDs",
+        "by": "AI",
+        "wentIn": {
+          "customer": null,
+          "product": null,
+          "quantity": 20,
+          "deliveryDate": "2027-01-11",
+          "sameAsLastTime": true,
+          "quantityIsExtra": true
+        },
+        "cameOut": {
+          "shortList": [],
+          "order": {
+            "customerId": "2077",
+            "productId": "7310",
+            "quantity": 100,
+            "deliveryDate": "2027-01-11"
+          }
+        },
+        "seconds": 0.002
+      },
+      {
+        "title": "Check it at the gate",
+        "by": "Code",
+        "wentIn": {
+          "customerId": "2077",
+          "productId": "7310",
+          "quantity": 100,
+          "deliveryDate": "2027-01-11"
+        },
+        "cameOut": [
+          {
+            "name": "All fields",
+            "ok": true,
+            "why": "4 of 4"
+          },
+          {
+            "name": "One match",
+            "ok": true,
+            "why": "Weber, M8 bolt, blue"
+          },
+          {
+            "name": "Normal amount",
+            "ok": true,
+            "why": "usually 60 to 120"
+          },
+          {
+            "name": "In stock",
+            "ok": true,
+            "why": "500 in stock"
+          }
+        ],
+        "seconds": 0.001
+      }
+    ],
+    "orderNumber": null,
+    "error": null
+  }
+]

@@ -1,0 +1,12 @@
+[
+  { "id": "7310", "name": "M8 bolt, blue", "stock": 500 },
+  { "id": "7311", "name": "M10 bolt, blue", "stock": 320 },
+  { "id": "7312", "name": "M8 bolt, steel", "stock": 900 },
+  { "id": "7313", "name": "M6 bolt, blue", "stock": 250 },
+  { "id": "7420", "name": "M8 nut, steel", "stock": 1200 },
+  { "id": "7421", "name": "M10 nut, steel", "stock": 800 },
+  { "id": "7510", "name": "M8 washer, steel", "stock": 2000 },
+  { "id": "8100", "name": "Work gloves, leather, size 10", "stock": 60 },
+  { "id": "8205", "name": "Hydraulic hose, 12 mm, 2 m", "stock": 40 },
+  { "id": "8300", "name": "Ball bearing 6204", "stock": 150 }
+]

@@ -1,0 +1,13 @@
+[
+  { "customerId": "1042", "date": "2026-10-05", "productId": "7310", "quantity": 10 },
+  { "customerId": "1042", "date": "2026-11-09", "productId": "7310", "quantity": 50 },
+  { "customerId": "1042", "date": "2026-12-07", "productId": "7310", "quantity": 40 },
+  { "customerId": "2077", "date": "2026-09-14", "productId": "7310", "quantity": 60 },
+  { "customerId": "2077", "date": "2026-10-26", "productId": "7310", "quantity": 120 },
+  { "customerId": "2077", "date": "2026-12-01", "productId": "7310", "quantity": 80 },
+  { "customerId": "3015", "date": "2026-10-16", "productId": "7510", "quantity": 200 },
+  { "customerId": "3015", "date": "2026-11-20", "productId": "7420", "quantity": 200 },
+  { "customerId": "4120", "date": "2026-10-12", "productId": "7310", "quantity": 10 },
+  { "customerId": "4120", "date": "2026-11-23", "productId": "7310", "quantity": 50 },
+  { "customerId": "4120", "date": "2026-12-08", "productId": "7310", "quantity": 30 }
+]

@@ -1,0 +1,6 @@
+[
+  {"from": "orders@miller.example", "date": "2027-01-11", "subject": "Order", "text": "Hello,\n\nplease send us thirty blue M8 bolts by Friday.\n\nThanks,\nMiller"},
+  {"from": "einkauf@weber.example", "date": "2027-01-11", "subject": "Order", "text": "Hi, same as last time, but twenty more.\n\nWeber"},
+  {"from": "lars@jensen.example", "date": "2027-01-11", "subject": "Delivery", "text": "Hello, where is my delivery? It should have been here yesterday.\n\nLars Jensen"},
+  {"from": "werkstatt@schmidt.example", "date": "2027-01-11", "subject": "ordr", "text": "hi, ned thirtn bleu M8 blots til friday pls\n\nschmidt"}
+]

@@ -1,0 +1,6 @@
+[
+  { "id": "1042", "name": "Miller", "emails": ["orders@miller.example"] },
+  { "id": "2077", "name": "Weber", "emails": ["einkauf@weber.example"] },
+  { "id": "3015", "name": "Jensen", "emails": ["lars@jensen.example"] },
+  { "id": "4120", "name": "Schmidt", "emails": ["werkstatt@schmidt.example"] }
+]
